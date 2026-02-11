@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyRestaurant</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Hero Section */
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1350&q=80');
+      background-size: cover;
+      background-position: center;
+      height: 500px;
+      position: relative;
+      color: white;
+    }
+    .hero-overlay {
+      position: absolute;
+      top:0; left:0; right:0; bottom:0;
+      background-color: rgba(0,0,0,0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      flex-direction: column;
+    }
+    /* Footer */
+    footer a {
+      text-decoration: none;
+      margin: 0 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand" href="#">MyRestaurant</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-overlay">
+      <h1 class="display-4">Delicious Meals Await</h1>
+      <p class="lead">Experience the best flavors in town</p>
+      <a href="#menu" class="btn btn-primary btn-lg mt-3">View Menu</a>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="container py-5">
+    <h2 class="text-center mb-5">Our Menu</h2>
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1600891964559-2d1d5c6a0b76?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Dish 1">
+          <div class="card-body">
+            <h5 class="card-title">Spaghetti Carbonara</h5>
+            <p class="card-text">Classic Italian pasta with creamy sauce and bacon.</p>
+            <p class="card-text"><strong>$12</strong></p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1600891964512-4d50d7c8f2ee?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Dish 2">
+          <div class="card-body">
+            <h5 class="card-title">Grilled Salmon</h5>
+            <p class="card-text">Fresh salmon grilled to perfection with herbs and lemon.</p>
+            <p class="card-text"><strong>$18</strong></p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1600891964506-88b1181e85d5?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Dish 3">
+          <div class="card-body">
+            <h5 class="card-title">Caesar Salad</h5>
+            <p class="card-text">Crisp romaine lettuce with creamy Caesar dressing.</p>
+            <p class="card-text"><strong>$8</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="container py-5">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="https://images.unsplash.com/photo-1555992336-03a23c9694c5?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded" alt="Restaurant">
+      </div>
+      <div class="col-md-6">
+        <h2>About Us</h2>
+        <p>At MyRestaurant, we pride ourselves on serving the freshest and most delicious dishes made with love. Our chefs use the finest ingredients to bring authentic flavors straight to your table.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="container py-5">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <form>
+      <div class="mb-3">
+        <label for="name" class="form-label">Name</label>
+        <input type="text" class="form-control" id="name">
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <input type="email" class="form-control" id="email">
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label">Message</label>
+        <textarea class="form-control" id="message" rows="3"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-light text-center py-4">
+    &copy; 2026 MyRestaurant | Follow us on
+    <a href="#">Facebook</a>,
+    <a href="#">Instagram</a>,
+    <a href="#">Twitter</a>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
